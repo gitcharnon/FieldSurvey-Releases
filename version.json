@@ -2,7 +2,7 @@
   "latestVersionCode": 1,
   "latestVersionName": "1.0.0",
   "minSupportedVersionCode": 1,
-  "isForceUpdate": false,
-  "releaseNotes": "Initial standalone release of FieldSurvey",
+  "status": "active",
+  "message": "เปิดตัว FieldSurvey v1.0.0 แอปสำรวจภาคสนามและบันทึก Excel แบบ Standalone",
   "downloadUrl": "https://github.com/gitcharnon/FieldSurvey-Releases/releases/latest"
 }
